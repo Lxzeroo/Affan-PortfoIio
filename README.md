@@ -21,7 +21,7 @@ A personal portfolio website for Affan, a CSBS engineering student aspiring to b
 
 ### Prerequisites
 
-- Node.js 18+ 
+- Node.js 18.18 or later
 - npm or yarn
 
 ### Installation
