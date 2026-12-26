@@ -1,6 +1,6 @@
 # Affan's Portfolio
 
-A personal portfolio website for Affan, a CSBS engineering student aspiring to be an SDE, built with Next.js 15, TypeScript, and Tailwind CSS featuring a custom hand-drawn design system.
+A personal portfolio website for Affan, a CSBS engineering student aspiring to be an SDE, built with Next.js 16, TypeScript, and Tailwind CSS featuring a custom hand-drawn design system.
 
 ## Features
 
@@ -12,7 +12,7 @@ A personal portfolio website for Affan, a CSBS engineering student aspiring to b
 
 ## Tech Stack
 
-- [Next.js 15](https://nextjs.org/) (App Router)
+- [Next.js 16](https://nextjs.org/) (App Router)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [next/font](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) for Google Fonts (Kalam & Patrick Hand)
@@ -21,7 +21,7 @@ A personal portfolio website for Affan, a CSBS engineering student aspiring to b
 
 ### Prerequisites
 
-- Node.js 18.18 or later
+- Node.js 20.9 or later
 - npm or yarn
 
 ### Installation
